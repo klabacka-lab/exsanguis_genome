@@ -1,0 +1,20 @@
+#!/bin/bash
+#SBATCH --job-name=quast
+#SBATCH --time=06:00:00
+#SBATCH --nodes=1
+#SBATCH --ntasks=16
+#SBATCH --mem=64G
+#SBATCH --mail-user=alosuna@byu.edu
+#SBATCH --mail-type=END,FAIL
+#SBATCH --output=/home/alosuna/exsanguis_genome/logs/quast_%j.out
+
+source ~/.bashrc
+conda activate assembly
+
+ASM=~/exsanguis_genome/assembly
+OUT=~/nobackup/autodelete/exsanguis/quast
+
+quast.py $ASM/aexs.asm.bp.p_utg.fasta $ASM/aexs.asm.bp.p_ctg.fasta \
+  -o $OUT -t 16 --large --eukaryote --labels p_utg,p_ctg
+
+cp $OUT/report.tsv ~/exsanguis_genome/results/quast_report.tsv

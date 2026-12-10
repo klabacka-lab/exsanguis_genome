@@ -1,0 +1,23 @@
+Assembly	p_utg	p_ctg
+# contigs (>= 0 bp)	14129	539
+# contigs (>= 1000 bp)	14129	539
+# contigs (>= 5000 bp)	14067	537
+# contigs (>= 10000 bp)	13755	528
+# contigs (>= 25000 bp)	9864	446
+# contigs (>= 50000 bp)	4631	298
+Total length (>= 0 bp)	5195437148	2617665714
+Total length (>= 1000 bp)	5195437148	2617665714
+Total length (>= 5000 bp)	5195189509	2617657108
+Total length (>= 10000 bp)	5192670741	2617587695
+Total length (>= 25000 bp)	5121048304	2615989598
+Total length (>= 50000 bp)	4939257192	2610760719
+# contigs	14123	539
+Largest contig	10557049	159200703
+Total length	5195419613	2617665714
+GC (%)	42.97	43.23
+N50	2256852	51663893
+N90	372124	6838822
+auN	2631035.3	60330575.0
+L50	711	15
+L90	2636	72
+# N's per 100 kbp	0.00	0.00
