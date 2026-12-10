@@ -1,2 +1,11 @@
 *.out
 *.swp
+*.fasta
+*.fa
+*.fastq.gz
+*.bam
+*.pbi
+*.gfa
+*.bin
+raw_bams/
+assembly/
