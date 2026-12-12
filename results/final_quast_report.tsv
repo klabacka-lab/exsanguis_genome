@@ -1,0 +1,23 @@
+Assembly	final
+# contigs (>= 0 bp)	14107
+# contigs (>= 1000 bp)	14107
+# contigs (>= 5000 bp)	14045
+# contigs (>= 10000 bp)	13733
+# contigs (>= 25000 bp)	9854
+# contigs (>= 50000 bp)	4631
+Total length (>= 0 bp)	5194878744
+Total length (>= 1000 bp)	5194878744
+Total length (>= 5000 bp)	5194631105
+Total length (>= 10000 bp)	5192112337
+Total length (>= 25000 bp)	5120727361
+Total length (>= 50000 bp)	4939257192
+# contigs	14101
+Largest contig	10557049
+Total length	5194861209
+GC (%)	42.97
+N50	2256852
+N90	372124
+auN	2631315.2
+L50	711
+L90	2635
+# N's per 100 kbp	0.00

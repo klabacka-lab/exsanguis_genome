@@ -1,0 +1,27 @@
+#!/bin/bash
+#SBATCH --job-name=bt_create
+#SBATCH --time=24:00:00
+#SBATCH --nodes=1
+#SBATCH --ntasks=4
+#SBATCH --mem=64G
+#SBATCH --mail-user=alosuna@byu.edu
+#SBATCH --mail-type=END,FAIL
+#SBATCH --output=/home/alosuna/exsanguis_genome/logs/bt_create_%j.out
+
+source ~/.bashrc
+conda activate blobtools
+
+ASM=~/exsanguis_genome/assembly/aexs.p_utg.nomito.fasta
+cd ~/nobackup/autodelete/exsanguis/blobtools
+
+samtools index -@ 4 nomito_sorted.bam
+
+blobtools create -i $ASM -b nomito_sorted.bam -t nomito.blast.out \
+  --nodes taxdump/nodes.dmp --names taxdump/names.dmp -o aexs_nomito
+
+mkdir -p plots
+blobtools plot -i aexs_nomito.blobDB.json -r phylum -o plots/
+blobtools view -i aexs_nomito.blobDB.json -r phylum -o ./
+
+mkdir -p ~/exsanguis_genome/results/blobtools
+cp plots/*.png plots/*stats.txt aexs_nomito.blobDB.table.txt ~/exsanguis_genome/results/blobtools/

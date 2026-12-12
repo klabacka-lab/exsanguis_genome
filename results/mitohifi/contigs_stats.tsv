@@ -1,0 +1,17 @@
+# Related mitogenome is 16288 bp long and has 37 genes
+contig_id	frameshifts_found	annotation_file	length(bp)	number_of_genes	was_circular
+final_mitogenome	No frameshift found	final_mitogenome.gb	17400	37	True
+utg000008l	No frameshift found	final_mitogenome.gb	17400	37	True
+utg000095l	No frameshift found	potential_contigs/utg000095l/utg000095l.mitogenome.rotated.gb	17389	37	True
+utg003437l	No frameshift found	potential_contigs/utg003437l/utg003437l.mitogenome.rotated.gb	17392	36	True
+utg003438l	No frameshift found	potential_contigs/utg003438l/utg003438l.mitogenome.rotated.gb	17334	37	True
+utg005069l	No frameshift found	potential_contigs/utg005069l/utg005069l.mitogenome.rotated.gb	17065	37	True
+utg006720l	ND5;CYTB;ND4	potential_contigs/utg006720l/utg006720l.mitogenome.rotated.gb	17391	36	True
+utg006721l	ATP6;ND6;ND5;CYTB	potential_contigs/utg006721l/utg006721l.mitogenome.rotated.gb	17387	37	True
+utg007646l	ND5	potential_contigs/utg007646l/utg007646l.mitogenome.rotated.gb	17415	36	True
+utg008694l	No frameshift found	potential_contigs/utg008694l/utg008694l.mitogenome.rotated.gb	17411	37	True
+utg009410l	CYTB;ND4	potential_contigs/utg009410l/utg009410l.mitogenome.rotated.gb	17414	38	True
+utg012136l	No frameshift found	potential_contigs/utg012136l/utg012136l.mitogenome.rotated.gb	17392	37	True
+utg012377l	No frameshift found	potential_contigs/utg012377l/utg012377l.mitogenome.rotated.gb	17404	37	False
+utg013245l	No frameshift found	potential_contigs/utg013245l/utg013245l.mitogenome.rotated.gb	17333	37	False
+utg014048l	No frameshift found	potential_contigs/utg014048l/utg014048l.mitogenome.rotated.gb	17334	37	True

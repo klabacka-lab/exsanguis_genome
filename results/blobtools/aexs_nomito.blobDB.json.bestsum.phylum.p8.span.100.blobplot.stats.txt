@@ -1,0 +1,10 @@
+## 1.1.1
+## bam0=/nobackup/autodelete/usr/alosuna/exsanguis/blobtools/nomito_sorted.bam
+# name	colour	count_visible	count_visible_perc	span_visible	span_visible_perc	n50	gc_mean	gc_std	bam0_mean	bam0_std	bam0_read_map	bam0_read_map_p
+all	None	14,107	100.0%	5,194,878,744	100.0%	2,256,852	0.44	0.036	15.7	10.5	14,325,488	90.3%
+Chordata	#1f77b4	12,384	100.0%	4,852,704,158	100.0%	2,224,121	0.44	0.035	16.3	10.6	13,424,894	84.7%
+Arthropoda	#ff7f0e	1,178	100.0%	314,820,771	100.0%	3,524,861	0.43	0.029	12.8	8.7	856,467	5.4%
+no-hit	#d3d3d3	529	100.0%	21,403,848	100.0%	61,643	0.47	0.042	8.2	6.0	28,016	0.2%
+Mollusca	#d62728	14	100.0%	5,879,137	100.0%	2,312,058	0.49	0.037	14.0	7.9	15,920	0.1%
+unresolved	#9467bd	1	100.0%	51,454	100.0%	51,454	0.49	0.0	34.2	0.0	185	0.0%
+Cnidaria	#e377c2	1	100.0%	19,376	100.0%	19,376	0.42	0.0	2.9	0.0	6	0.0%

@@ -1,0 +1,9 @@
+# compleasm version is: 0.2.10
+# The lineage dataset is: sauropsida_odb12 (Creation date: 2026-05-22, number of genomes: 79, number of BUSCOs: 6118)
+## lineage: sauropsida_odb12
+S:1.99%, 122
+D:95.18%, 5823
+F:0.29%, 18
+I:0.00%, 0
+M:2.53%, 155
+N:6118

@@ -1,0 +1,20 @@
+#!/bin/bash
+#SBATCH --job-name=bt_map
+#SBATCH --time=24:00:00
+#SBATCH --nodes=1
+#SBATCH --ntasks=32
+#SBATCH --mem=128G
+#SBATCH --mail-user=alosuna@byu.edu
+#SBATCH --mail-type=END,FAIL
+#SBATCH --output=/home/alosuna/exsanguis_genome/logs/bt_map_%j.out
+
+source ~/.bashrc
+conda activate assembly
+
+ASM=~/exsanguis_genome/assembly/aexs.p_utg.nomito.fasta
+RUN1=/grphome/grp_reptile_genomics/exsanguis_genome/daniel_lizard/m84100_241113_062539_s3.hifi_reads.bc1017.fastq.gz
+RUN2=~/nobackup/autodelete/exsanguis/raw_fastq/m84100_250911_183557_s3.hifi_reads.bc1015.fastq.gz
+cd ~/nobackup/autodelete/exsanguis/blobtools
+
+minimap2 -ax map-hifi -t 32 $ASM $RUN1 $RUN2 | samtools sort -@ 8 -m 4G -o nomito_sorted.bam
+samtools index -c nomito_sorted.bam

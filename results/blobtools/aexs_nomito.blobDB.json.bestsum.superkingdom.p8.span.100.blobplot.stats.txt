@@ -1,0 +1,6 @@
+## 1.1.1
+## bam0=/nobackup/autodelete/usr/alosuna/exsanguis/blobtools/nomito_sorted.bam
+# name	colour	count_visible	count_visible_perc	span_visible	span_visible_perc	n50	gc_mean	gc_std	bam0_mean	bam0_std	bam0_read_map	bam0_read_map_p
+all	None	14,107	100.0%	5,194,878,744	100.0%	2,256,852	0.44	0.036	15.7	10.5	14,325,488	90.3%
+undef	#1f77b4	13,578	100.0%	5,173,474,896	100.0%	2,263,222	0.44	0.035	16.0	10.5	14,297,472	90.2%
+no-hit	#d3d3d3	529	100.0%	21,403,848	100.0%	61,643	0.47	0.042	8.2	6.0	28,016	0.2%
